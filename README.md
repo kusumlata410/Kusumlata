@@ -46,17 +46,7 @@ Git | GitHub | VS Code
 
 ---
 
-## 📊 GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" />
-</p>
-
----
 
 ## 🏆 Hackathons & Achievements
 
@@ -68,8 +58,8 @@ Git | GitHub | VS Code
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: [Your LinkedIn Link]
-- 📧 Email: your-email@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/trisha-gautam-2b8627299?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- 📧 Email: kusym89@gmail.com
 
 ---
 
